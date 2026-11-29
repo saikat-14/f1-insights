@@ -10,3 +10,4 @@
 2026-11-21 18:43:43Z  ERROR fastf1.exceptions.DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
 2026-11-21 23:42:38Z  ERROR fastf1.exceptions.DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
 2026-11-28 22:55:09Z  ERROR fastf1.exceptions.DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
+2026-11-29 03:29:26Z  ERROR fastf1.exceptions.DataNotLoadedError: The data you are trying to access has not been loaded yet. See `Session.load`
